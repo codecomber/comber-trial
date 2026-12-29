@@ -1,0 +1,4 @@
+body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem; color: #17212b; background: #fff; }
+nav a { margin-right: 1rem; } a { color: #0b5d54; }
+button { font: inherit; padding: .5rem 1rem; border: 1px solid #0b5d54; border-radius: 6px; background: #0b5d54; color: #fff; cursor: pointer; }
+output { display: block; margin-top: 1rem; }
