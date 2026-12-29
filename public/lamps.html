@@ -8,7 +8,12 @@
 <p>One lamp, in brass.</p>
 <button type="button" id="more">Show details</button>
 <output id="details"></output>
-<script>document.getElementById("more").addEventListener("click", () => { document.getElementById("details").textContent = "30 cm high, warm light."; });</script>
+<button type="button" id="order">Order this lamp</button>
+<script>
+  // Problem 1: the button throws. Problem 2: the order goes to an address that is not there.
+  document.getElementById("more").addEventListener("click", () => { document.getElementById("details").textContent = lamp.details.text; });
+  document.getElementById("order").addEventListener("click", async () => { const answer = await fetch("/stock.json"); document.getElementById("details").textContent = answer.ok ? "Ordered." : "Sorry, that did not work."; });
+</script>
 </main>
 </body>
 </html>
